@@ -1,7 +1,7 @@
 {
-  "build": 100,
-  "date": "20.10.2026",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-100/kgres-plan-2026-10-20-100.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-100/kgres-plan-2026-10-20-100.html",
-  "notes": "ГТ-4: подземная часть на прежних отметках — пол в уровне нижнего этажа УП-3, без уступа"
+  "build": 113,
+  "date": "04.12.2026",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-113/kgres-plan-2026-12-04-113.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-113/kgres-plan-2026-12-04-113.html",
+  "notes": "Демонтаж-Навигатор: шрифт IBM Plex Sans, логотип при входе, сворачивание меню и разделов, кастомный курсор, исправление опор эстакад, коллизий и контуров серых зданий"
 }
