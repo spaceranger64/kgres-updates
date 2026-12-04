@@ -1,7 +1,7 @@
 {
-  "build": 113,
+  "build": 114,
   "date": "04.12.2026",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-113/kgres-plan-2026-12-04-113.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-113/kgres-plan-2026-12-04-113.html",
-  "notes": "Демонтаж-Навигатор: шрифт IBM Plex Sans, логотип при входе, сворачивание меню и разделов, кастомный курсор, исправление опор эстакад, коллизий и контуров серых зданий"
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-114/kgres-plan-2026-12-04-114.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-114/kgres-plan-2026-12-04-114.html",
+  "notes": "Возвращены детальные 3D-модели зданий КГРЭС и блок «Разрез детальной модели» (сохранены все остальные правки сборки 113)"
 }
