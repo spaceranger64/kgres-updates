@@ -1,7 +1,7 @@
 {
-  "build": 139,
-  "date": "05.12.2026",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-139/kgres-plan-2026-12-05-139.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-139/kgres-plan-2026-12-05-139.html",
-  "notes": "Сборка №139: исправлены наложения в прогулке и полёте (ПК, 412×860, 740×360), кнопка прозрачности стен, ЛКМ/ПКМ и курсор в рисовании, перетаскивание и размер меню рисования и котлована, многоточечная линейка с Ctrl+Z/Y, котлован по контуру с валидацией, ПГУ-3 в #hud, обрезка гражданской застройки, единый «_», устранён остаточный #kg-lock (CI + Android 15)"
+  "build": 141,
+  "date": "kgres-plan-pgu3-141.apk",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-141/kgres-plan-pgu3-141.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-141/kgres-plan-2026-12-05-141.html",
+  "notes": "Объём узкого повёрнутого котлована 1,00 м³, сводка отходов без 1 408 т повторного использования, цветной лом до 4 знаков (075: 0,0146 т), ПГУ-3 в «Плоско» и кнопка сравнения Tab→клик→Пробел"
 }
