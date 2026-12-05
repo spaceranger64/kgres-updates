@@ -1,7 +1,7 @@
 {
-  "build": 124,
+  "build": 139,
   "date": "05.12.2026",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-124/kgres-plan-2026-12-05-124.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-124/kgres-plan-2026-12-05-124.html",
-  "notes": "Сборка №124: исправлено сворачивание меню, убраны 47 лишних серых резервуаров в зоне стройки, уменьшен размер APK/HTML (−21%), ускорен старт и 3D-рендер (проверено в CI и на Android 15)"
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-139/kgres-plan-2026-12-05-139.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-139/kgres-plan-2026-12-05-139.html",
+  "notes": "Сборка №139: исправлены наложения в прогулке и полёте (ПК, 412×860, 740×360), кнопка прозрачности стен, ЛКМ/ПКМ и курсор в рисовании, перетаскивание и размер меню рисования и котлована, многоточечная линейка с Ctrl+Z/Y, котлован по контуру с валидацией, ПГУ-3 в #hud, обрезка гражданской застройки, единый «_», устранён остаточный #kg-lock (CI + Android 15)"
 }
