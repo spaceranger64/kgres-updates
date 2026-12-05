@@ -1,7 +1,7 @@
 {
-  "build": 144,
-  "date": "kgres-plan-pgu3-144.apk",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-144/kgres-plan-pgu3-144.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-144/kgres-plan-2026-12-05-144.html",
-  "notes": "Прозрачность застройки/сетей, однострочный «Суммарный объём», постоянная кнопка «Демонтировано» с засыпкой, единый поиск с категориями, правки З-038/З-005/мастерской №108, очистка 28 лишних объектов, именованные «Выемки»"
+  "build": 146,
+  "date": "kgres-plan-pgu3-146.apk",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-146/kgres-plan-pgu3-146.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-146/kgres-plan-2026-12-05-146.html",
+  "notes": "Исправления по приёмке №144: отмена/повтор выемок (Ctrl+Z/Y), фактическая непрозрачность ПГУ-3 при 100%/80%, точный поиск 108А/211000029000/мастерская БОУ и «З‑038», «Сети» в «Демонтировано», дельта-отмена засыпки, zero_abs boy"
 }
