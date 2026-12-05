@@ -3,5 +3,5 @@
   "date": "05.12.2026",
   "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-122/kgres-plan-2026-12-05-122.apk",
   "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-122/kgres-plan-2026-12-05-122.html",
-  "notes": "Промежуточная сборка — не проверена в эмуляторе"
+  "notes": "Оптимизация запуска (ленивая расшифровка), 3D-рендера, меток и бегущая строка загрузки (проверено в CI и на Android 15)"
 }
