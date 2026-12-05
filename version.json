@@ -1,7 +1,7 @@
 {
-  "build": 122,
+  "build": 124,
   "date": "05.12.2026",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-122/kgres-plan-2026-12-05-122.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-122/kgres-plan-2026-12-05-122.html",
-  "notes": "Оптимизация запуска (ленивая расшифровка), 3D-рендера, меток и бегущая строка загрузки (проверено в CI и на Android 15)"
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-124/kgres-plan-2026-12-05-124.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-124/kgres-plan-2026-12-05-124.html",
+  "notes": "Сборка №124: исправлено сворачивание меню, убраны 47 лишних серых резервуаров в зоне стройки, уменьшен размер APK/HTML (−21%), ускорен старт и 3D-рендер (проверено в CI и на Android 15)"
 }
