@@ -1,7 +1,7 @@
 {
-  "build": 146,
-  "date": "kgres-plan-pgu3-146.apk",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-146/kgres-plan-pgu3-146.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-146/kgres-plan-2026-12-05-146.html",
-  "notes": "Исправления по приёмке №144: отмена/повтор выемок (Ctrl+Z/Y), фактическая непрозрачность ПГУ-3 при 100%/80%, точный поиск 108А/211000029000/мастерская БОУ и «З‑038», «Сети» в «Демонтировано», дельта-отмена засыпки, zero_abs boy"
+  "build": 149,
+  "date": "kgres-plan-pgu3-149.apk",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-149/kgres-plan-pgu3-149.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-149/kgres-plan-2026-12-06-149.html",
+  "notes": "Промежуточная сборка — не проверена в эмуляторе"
 }
