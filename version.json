@@ -1,7 +1,7 @@
 {
-  "build": 149,
-  "date": "kgres-plan-pgu3-149.apk",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-149/kgres-plan-pgu3-149.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-149/kgres-plan-2026-12-06-149.html",
-  "notes": "Промежуточная сборка — не проверена в эмуляторе"
+  "build": 166,
+  "date": "kgres-plan-pgu3-166.apk",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-166/kgres-plan-pgu3-166.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-166/kgres-plan-2026-12-07-166.html",
+  "notes": "Расширенный экспорт объекта (Excel / PDF), луч в радиальном меню, полная демонтажная ведомость, группы и Ctrl+Z"
 }
