@@ -1,7 +1,7 @@
 {
-  "build": 183,
-  "date": "kgres-plan-pgu3-183.apk",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-183/kgres-plan-pgu3-183.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-183/kgres-plan-2026-12-09-183.html",
-  "notes": "Показатель объёма грунта для обратной засыпки в карточке каждого объекта с подземной частью и отдельный сводный раздел в «Отходах по площадке»; плавный контур планируемого котлована за мышкой без замирания; удалена служебная строка про works.csv; поддержка выделения нескольких объектов с зажатым Ctrl."
+  "build": 184,
+  "date": "kgres-plan-pgu3-184.apk",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-184/kgres-plan-pgu3-184.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-184/kgres-plan-2026-12-09-184.html",
+  "notes": "Возвращена прежняя аккуратная подсветка при выделении объектов; добавлена карточка конуса выкопанного грунта (характеристики, перемещение, удаление); восстановлена задержка удержания 0,45 с перед созданием котлована."
 }
