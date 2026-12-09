@@ -1,7 +1,7 @@
 {
-  "build": 179,
-  "date": "kgres-plan-pgu3-179.apk",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-179/kgres-plan-pgu3-179.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-179/kgres-plan-2026-12-08-179.html",
-  "notes": "Водоотведение ВО (Лист 17 ПОР 090): зумпфы З-1/З-2, отстойник, шланг сброса в колодец К 27-27, анимация потока, режим Межень/Паводок и мониторинг"
+  "build": 181,
+  "date": "kgres-plan-pgu3-181.apk",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-181/kgres-plan-pgu3-181.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-181/kgres-plan-2026-12-09-181.html",
+  "notes": "Опасные зоны строго по данным ПОР (ВО по Листу 3 с тамбуром и пристройками, котлованы ПОР 102–104, дымовые трубы 1/3 H, полная ГТ-3 с надземной эстакадой); плавная кривая прозрачности кап. застройки без скачка на 5%; кнопка «Водоотведение (Лист 17 ПОР)» в карточке ВО и быстрые переходы на Этап 0 / Этап 5.5."
 }
