@@ -1,7 +1,7 @@
 {
-  "build": 182,
-  "date": "kgres-plan-pgu3-182.apk",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-182/kgres-plan-pgu3-182.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-182/kgres-plan-2026-12-09-182.html",
-  "notes": "Возвращены размеры и высотные отметки зданий при выделении в режиме прогулки; объединены «Характеристики», «Паспорт» и «Отходы» в единую кнопку «Паспорт» с полным переносом всех данных; конус выкопанного грунта свободно перемещается за курсором и устанавливается щелчком ЛКМ (план двигается ПКМ + WASD)."
+  "build": 183,
+  "date": "kgres-plan-pgu3-183.apk",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-183/kgres-plan-pgu3-183.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-183/kgres-plan-2026-12-09-183.html",
+  "notes": "Показатель объёма грунта для обратной засыпки в карточке каждого объекта с подземной частью и отдельный сводный раздел в «Отходах по площадке»; плавный контур планируемого котлована за мышкой без замирания; удалена служебная строка про works.csv; поддержка выделения нескольких объектов с зажатым Ctrl."
 }
