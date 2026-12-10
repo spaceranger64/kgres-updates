@@ -1,7 +1,7 @@
 {
-  "build": 184,
-  "date": "kgres-plan-pgu3-184.apk",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-184/kgres-plan-pgu3-184.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-184/kgres-plan-2026-12-09-184.html",
-  "notes": "Возвращена прежняя аккуратная подсветка при выделении объектов; добавлена карточка конуса выкопанного грунта (характеристики, перемещение, удаление); восстановлена задержка удержания 0,45 с перед созданием котлована."
+  "build": 185,
+  "date": "kgres-plan-pgu3-185.apk",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-185/kgres-plan-pgu3-185.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-185/kgres-plan-2026-12-10-185.html",
+  "notes": "Отключено отображение опасных зон для всех коммуникаций, инженерных сетей и эстакад (как при выделении, так и в общем слое)."
 }
