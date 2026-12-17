@@ -1,7 +1,7 @@
 {
-  "build": 192,
-  "date": "15.12.2026",
-  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-192/kgres-plan-pgu3-192.apk",
-  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-192/kgres-plan-2026-12-15-192.html",
-  "notes": "Добавлены геометки с сохранением координат. Уточнены модели и трассы инженерных сетей, исправлены сечения труб и воздуховодов."
+  "build": 198,
+  "date": "17.12.2026",
+  "apk": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-198/kgres-plan-pgu3-198.apk",
+  "html": "https://github.com/spaceranger64/Claude-Code-123/releases/download/build-198/kgres-plan-2026-12-17-198.html",
+  "notes": "Добавлены редактор схемы панорам и тестовый маршрут. Исправлено перекрытие кнопок на телефоне. Для скачивания войдите в GitHub с доступом к репозиторию."
 }
